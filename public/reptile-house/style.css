@@ -1,0 +1,36 @@
+body {
+    background-color: #F6F3EC;
+    color: #222222;
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header.fcz-site-header {
+    background-color: #1C3B2B;
+    padding: 10px 20px;
+}
+
+.fcz-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fcz-logo {
+    height: 40px;
+}
+
+.fcz-main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.fcz-main-nav a {
+    color: white;
+    text-decoration: none;
+}
