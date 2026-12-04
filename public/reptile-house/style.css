@@ -63,3 +63,30 @@ h1, h2, h3 {
     height: auto;
     border-radius: 4px;
 }
+
+.fast-facts {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.fast-facts li {
+    padding: 4px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.did-you-know {
+    background-color: #E5A83B;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #1C3B2B;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
