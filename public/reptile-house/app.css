@@ -29,6 +29,15 @@ nav {
     width: 18%;
     margin-right: auto;
 }
-.TCard img {
+#Cards img {
     width: 350px;
+}
+#Cards {
+    display: grid;
+}
+.TCard {
+    width: calc(37.53% - 0.75rem);  
+    box-sizing: border-box;
+    border: 2px solid #999999;
+    border-radius: 3px;
 }
