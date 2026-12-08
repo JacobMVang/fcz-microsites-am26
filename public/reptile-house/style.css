@@ -12,6 +12,16 @@ header.fcz-site-header {
     padding: 10px 20px;
 }
 
+.fcz-main-nav {
+    display: inline;
+    flex-wrap: nowrap;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #D96B27;
+  }
+
 .fcz-header-container {
     display: flex;
     justify-content: space-between;
@@ -90,3 +100,21 @@ footer {
     margin-top: 30px;
     font-size: 14px;
 }
+    /* -- Placeholder media query -- */
+
+/* @media (min-width: 768px) {
+    .fcz-header-container,  {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+    .grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .feat-grid {
+      flex-direction: row;
+      align-items: center;
+    }
+    .feat-grid > * {
+      flex: 1;
+    }
+  } */
