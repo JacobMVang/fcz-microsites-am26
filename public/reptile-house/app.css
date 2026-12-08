@@ -8,6 +8,7 @@ body {
 }
 
 header.fcz-site-header {
+    display:flex;
     background-color: #1C3B2B;
     padding: 10px 20px;
 }
