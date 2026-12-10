@@ -10,7 +10,10 @@ body {
 header.fcz-site-header {
     display:flex;
     background-color: #1C3B2B;
-    padding: 10px 20px;
+    list-style: none;
+    padding: 0%;
+    margin: 0%;
+    width: 100%;
 }
 
 .fcz-header-container {
@@ -22,7 +25,8 @@ header.fcz-site-header {
 
 
 .fcz-logo {
-    height: 40px;
+    height: 65px;
+    padding: 10px 15px;
 }
 
 .fcz-main-nav ul {
@@ -30,11 +34,18 @@ header.fcz-site-header {
     padding: 0;
     margin: 0;
     display: flex;
-    gap: 30px;
+    gap: 50px;
+    color: #fff;
 }
 
 .fcs-nav-list {
     align-items: center;
+}
+
+.fcz-nav-list li, ul {
+    font-size: 1.25rem;
+    flex: 1;
+    text-align: center;
 }
 
 .fcz-main-nav a {
