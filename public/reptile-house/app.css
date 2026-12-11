@@ -8,7 +8,7 @@ body {
 }
 
 header.fcz-site-header {
-    display:flex;
+    display: flex;
     background-color: #1C3B2B;
     list-style: none;
     padding: 0%;
@@ -80,6 +80,10 @@ h1, h2, h3 {
     max-width: 100%;
     height: auto;
     border-radius: 4px;
+}
+
+li {
+    display: flex;
 }
 
 .fast-facts {
