@@ -1,0 +1,159 @@
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#home-summary {
+    display: flex;
+    background-color: #F68B1F;
+    margin-bottom: 4%;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.fcz-nav-list {
+    display: flex;
+    flex-direction: row;
+    gap: .5em;
+    align-items: center;
+    justify-content: space-around;
+    margin: .5rem;
+    padding: 0%;
+}
+
+.fcz-logo-link {
+    margin-right: 5%;
+}
+
+.nav-text {
+    padding: 2em;
+    margin: 0;
+    gap: 0;
+    font-size: 200%;
+    transition: ease-in 350ms;
+}
+
+.nav-text:hover {
+    background-color: #F68B1F;
+}
+
+.banner {
+    background-image:url(homepage-images/home-kodragon.png);
+    background-size: cover;
+    background-position: center;
+    padding: 11%;
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color:#000000;
+}
+
+summary {
+    font-size: large;
+}
+
+.home-turtle {
+    order: 2;
+    justify-self: flex-end;
+    align-self: flex-end;
+    width: 40rem;
+    height: 30rem;
+    object-fit: cover;
+    border-radius: 0 0 0 50%;
+    margin: none;
+}
+
+.info {
+    text-wrap: wrap;
+    font-size: 1.5em;
+    margin-left: 12%;
+    margin-right: 12%;
+}
+
+.title {
+    font-size: 2.5em;
+    margin-left: 12%;
+    margin-right: 12%;
+}
+
+#time {
+    font-size: 2.5em;
+}
+
+h2#pickac {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+}
+
+.home-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.card-container {
+    position: relative;
+    width: 24rem;
+    height: 24rem;
+}
+
+.card {
+    object-fit: cover;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.text-overlay {
+    color: white;
+    opacity: 0;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 0;
+    font-size: 4rem;
+}
+
+.text-overlay:hover {
+    backdrop-filter: blur(4px);
+    background-color: rgb(0 0 0 / 20%);
+    opacity: 1;
+    transition: ease-in 250ms;
+}
+
+footer {
+    margin-top: 10%;
+    padding: 2.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.address {
+
+}
+
+.footer-info {
+    display: grid;
+    grid: repeat(3, auto) / repeat(3, auto);
+    gap: 2em;
+}
+
+.footer-text {
+
+}
