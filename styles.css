@@ -21,7 +21,7 @@ body {
     gap: .5em;
     align-items: center;
     justify-content: space-around;
-    margin: .5rem;
+    margin: 1em;
     padding: 0%;
 }
 
@@ -142,18 +142,11 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: center;
-}
-
-.address {
-
+    background-color: #F68B1F;
 }
 
 .footer-info {
     display: grid;
     grid: repeat(3, auto) / repeat(3, auto);
     gap: 2em;
-}
-
-.footer-text {
-
 }
