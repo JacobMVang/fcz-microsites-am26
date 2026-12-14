@@ -55,9 +55,9 @@ a {
 }
 
 .amphibian-banner {
-    background-image:url(amphibianspage-images/perched-frogs.jpg);
+    background-image:url(amphibianspage-images/perched-frogs.png);
     background-size: cover;
-    background-position: center;
+    background-position: 50% 35%;
     padding: 11%;
     margin: 0;
 }
