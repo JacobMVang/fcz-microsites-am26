@@ -145,16 +145,8 @@ footer {
     background-color: #F68B1F;
 }
 
-.address {
-
-}
-
 .footer-info {
     display: grid;
     grid: repeat(3, auto) / repeat(3, auto);
     gap: 2em;
-}
-
-.footer-text {
-
 }
