@@ -28,9 +28,44 @@ header.fcz-site-header {
     align-items: center;
 }
 
-.fcz-logo {
-    height: 40px;
+header.fcz-main-nav{
+    display: flex;
+    
 }
+
+.fcz-logo {
+    height: 65px;
+    padding: 10px 15px;
+}
+
+.fcz-main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 50px;
+    color: #fff;
+}
+
+.fcs-nav-list {
+    align-items: center;
+}
+
+.fcz-nav-list li, ul {
+    font-size: 1.25rem;
+    flex: 1;
+    text-align: center;
+}
+
+.fcz-main-nav a {
+    color: white;
+    text-decoration: none;
+}
+.fcz-main-nav a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
 
 .fcz-main-nav ul {
     list-style: none;
@@ -100,21 +135,5 @@ footer {
     margin-top: 30px;
     font-size: 14px;
 }
-    /* -- Placeholder media query -- */
 
-/* @media (min-width: 768px) {
-    .fcz-header-container,  {
-      flex-direction: row;
-      justify-content: space-between;
-    }
-    .grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .feat-grid {
-      flex-direction: row;
-      align-items: center;
-    }
-    .feat-grid > * {
-      flex: 1;
-    }
-  } */
+
