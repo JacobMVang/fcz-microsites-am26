@@ -1,0 +1,43 @@
+body {
+    background: #EAFDB8;
+}
+nav {
+    width: auto;
+    padding: 1rem 5%;
+    border-bottom: 1px solid;
+    backdrop-filter: blur(15px);
+    margin-bottom: 2rem;
+}
+.fcz-nav-list {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+.fcz-nav-list li a {
+    position: relative;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    text-decoration: none;
+}
+.fcz-nav-list li a:hover {
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+}
+.fcz-logo {
+    width: 18%;
+    margin-right: auto;
+}
+#Cards img {
+    width: 350px;
+}
+#Cards {
+    display: grid;
+}
+.TCard {
+    width: calc(37.53% - 0.75rem);  
+    box-sizing: border-box;
+    border: 2px solid #999999;
+    border-radius: 3px;
+}
